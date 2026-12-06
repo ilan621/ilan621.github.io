@@ -1,18 +1,16 @@
 Origin: ilan
 Label: ilan
 Suite: stable
-Codename: stable
+Version: 1.0
+Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: ilan RootHide Repository
-Date: Mon, 28 Sep 2026 14:45:46 GMT
-
+Description: ilan
+Support: https://ilan621.github.io/
+Icon: https://ilan621.github.io/CydiaIcon.png
 MD5Sum:
- c766f47cfff9e80e3e8d0cb61f1a469f 34260 Packages
- 62ba1821ac26c9518b03f0eec8f951a6 8773 Packages.gz
- 4c10f6459da909fd671821ca162b611f 8218 Packages.bz2
-
+ 166baea968fa262d542b4f9992bf76dc  28377 Packages
+ 442ffd88f7edefe0bb4b1260b8e576e5  12321 Packages.gz
 SHA256:
- b8c67f5c4299714dc323ec730b2e3de9d44fe284862ae67bb98697e0553af93c 34260 Packages
- 2dd94eaf2a52df1a5d609c7b1dd45b8659fc22bea89964135da4c49710e25e38 8773 Packages.gz
- 511112f01a9c2fad3347200967064c074959a9931bb510734022fc626fffb387 8218 Packages.bz2
+ 6e91dbc8c0889f25f9c3e90e38e718bb36a02c1348ce795e9148b1ee3438cf34  28377 Packages
+ d212595cb0fded809ed8dd38a11e9a9d7e400d0f171d473587f619b20f7d1aef  12321 Packages.gz
