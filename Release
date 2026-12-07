@@ -1,16 +1,10 @@
-Origin: ilan
-Label: ilan
+Origin: ilan621
+Label: ilan621
 Suite: stable
-Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64
 Components: main
-Description: ilan
-Support: https://ilan621.github.io/
-Icon: https://ilan621.github.io/CydiaIcon.png
-MD5Sum:
- c36b83f4fba706ca85cacd0809a58056  32648 Packages
- 43695cf9cdfb6d8e585606e02bf051fa  13975 Packages.gz
+Description: My Cydia Repo
 SHA256:
- c75d03ff74151707cdfd707a56137ebce614ca575aa5cda5ac58609cc90b7f22  32648 Packages
- 0ab5a8580a100de6207b73815195cf1da777535c01f309e1fa5b5ad0167f65cb  13975 Packages.gz
+  8312eaee4a43386a0aa4344d8dc511c57bc896d4251d8d24d32a2943d626cf02 26757 Packages
+  2fc686f208cb9d801c45daca7328596d7947900040111caf28f0a2d1d7f056ad 10394 Packages.gz
