@@ -1,6 +1,749 @@
-Package: aweme.x
-Version: 2.6.2
+Package: com.ylr.wcsurfacetrim
 Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: ylr
+Installed-Size: 272
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/AD com.ylr.wcsurfacetrim_1.0_iphoneos-arm64e.deb
+Size: 87578
+MD5sum: f8f0cf746852c8406fe38370698f46cd
+SHA1: 603e809e88ee9669f71493f2ca6027cc4d670895
+SHA256: bbeb64d9403c7395c93233d3b3cae4123fea2b71a18d2f982b1263126997b37f
+SHA512: aa4c10c6baf84a2ffbdbeb7e9256e504be948ed93618287936b790dfc8b45387a6bfc51a028054fc7d7ca5ac06bfa60621c835df20148477f33c5da0afda4ceb
+Description: 禁传播
+Name: 微信广而告之精简
+Author: ylr
+
+Package: com.w3ltyyy.lead
+Architecture: iphoneos-arm64e
+Version: 2.0.4
+Section: Tweaks
+Maintainer: w3ltyyy
+Installed-Size: 6864
+Filename: debs/Lead_2.0.4_roothide.deb
+Size: 1436652
+MD5sum: 596467c85ae4a8ee4e363f8bfa1052f6
+SHA1: 5a07d1275da086e10b6dfbffabd567a4e577a846
+SHA256: db217c15a2496edbafacbd21e085fea230a166a4ebd589e3d372302f171133aa
+SHA512: e821fc323bad4ec4e86b6f18ee434ab92f1a8f69c7d3ebfe8b410fc045b2060c8dbc052ab2e2db1ae9bf1e18b4ca59e9fb4730bb2c33ed4001a50054a288e5aa
+Description: The best Tweak For Telegram iOS
+Name: Lead
+Author: w3ltyyy
+
+Package: com.dao.neofreebird.bht
+Architecture: iphoneos-arm64e
+Version: 7.4.0
+Section: 嗨-工具
+Maintainer: NeoFreeBird
+Installed-Size: 11540
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
+Filename: debs/NFB_7.4.0_iphoneos-arm64e.deb
+Size: 4115370
+MD5sum: 06bf76b7bd6a4bf79312e2a137d2e88e
+SHA1: 3c649d13ccf0dfa43d5c961f9c330a7b6def4898
+SHA256: c445225968bf3ba81f1fe396de007c0cf7a1c73afcda68c0de9cd49910426a7c
+SHA512: e360a500a36a60bfde80d11a1f7590c365bb144a0d266fc28992ba3012f20547cf6f9ce44260d25cc337a3839387606526402a371fc9700399aaa9c8c1e0b300
+Description: NeoFreeBird 推特增强插件。
+Name: NeoFreeBird(RootHide)
+Author: NeoFreeBird
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.6-7
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-7-arm64e.deb
+Size: 6107278
+MD5sum: 6001394122110e333f2f5b5d3cbb8080
+SHA1: 5c8c463ddcc7fae49facaee43a9b89cedab26a0c
+SHA256: 5073ef47b1e5266c24890f57b97bf3e86d311617977c08cdbbbd406a014e4fe1
+SHA512: 99205d3f0fe64da7e28c3331915a57136b2b52e6f7b75bc3f3bbdf05d431dc0f0130f95626c223aef23d4c0a6bf43759ae44e237a4d69276b73edfeb84d63f67
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.6-8
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-8-arm64e.deb
+Size: 6135682
+MD5sum: 2562c2da11d35c15c966e8e6d17e78a4
+SHA1: eebbd918f5ac47eac40dc651eccd75e599511ef6
+SHA256: c1caa738b356bf061c8b6fe42e0fbec61dacb0d7048e3b9d59d3e1e3c911b28c
+SHA512: d971c8f8ad3a9f37e7133166bad560f59e90f0543a2a687afa1e023960540af1d0d68ddd3deb58d74e17dad21065ff6bde85725e8e403ecd31916457948b54b9
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.6-9
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-9-arm64e.deb
+Size: 4850944
+MD5sum: fa2e2690ade341302b7f63cdacb724fc
+SHA1: 6fef9230b7365b39d1e2f68add02e9095f9c9636
+SHA256: 178c3cc0916e0b6d3a718f1a7a8de8c170a1828b7ae2defc5f41ea53ed437cce
+SHA512: 74a84be8c10f2ca14aa87f782a68148eef8405cc2227577ca67dfcb1d3c37e8662ccd34895a1e307368b4af5b996044fc2a642a1d81cf3e98a246281d7008938
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.7-1
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.7-1-arm64e.deb
+Size: 4892374
+MD5sum: c8b7453bb6e8798b94d871cf04e920f5
+SHA1: b3fcf4a2b5dce5e086b5a3ac9e24e6615d0339cc
+SHA256: c10f40785dd96dd8fa12494d579ea6ca7278d55277bdcfeaa09ced389db6a0fd
+SHA512: 30541c90dd9154c5afe66f373aaa96a5bf8b76b8e4821aa169e6c7d350c492a3cbbda415a2fdc91a2aae53ecdd13705eb5c809b1bedb77dfc4099b4755778aef
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.7-2
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.7-2-arm64e.deb
+Size: 4919944
+MD5sum: bb73b7707e34c740ecfa38e0d3d39c90
+SHA1: f9bf17070cc026e408c1c9b63dc6f9145563bb8b
+SHA256: f0a7b6cee3a426ec274b969f16861b9bceeaee53111a5dab1b077afaf8116f4c
+SHA512: 505b1477681ebeaf14280a705703be5b5d1f7da5a804c6637332a97f13c1c4f2c472d78f350f28d5f5bd6699eaa126c8bfbcc7367a5728ea1f9f1a964974e339
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: com.huami.WCPulse
+Architecture: iphoneos-arm64e
+Version: 1.8-1
+Section: Tweaks
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.8-1-arm64e.deb
+Size: 3313374
+MD5sum: 6b30b790ce9121ea719c22cbe8fd13e5
+SHA1: 050c7c960c48dc04973e44f0afb741a2f49a2a0b
+SHA256: 197044b28f232fd1ddf5e3b4968ea205133913032e96c54103009f63a43ed516
+SHA512: 4645fcb568848dd8bbd32fd4717e4bd2afc6593e8b0eca11540a2c4d656c99ad7051a49467b6ecf0c4fea933c81f0ae31de710e572a6f90f2cafb5af4a3ac078
+Description: WCPulse
+Name: WCPulse
+Author: huami
+
+Package: cn.llld.ql
+Architecture: iphoneos-arm64e
+Version: 1.3.10
+Section: System
+Maintainer: 来了老弟
+Installed-Size: 860
+Depends: firmware (>= 14.0)
+Filename: debs/cn.llld.ql_1.3.10_iphoneos-arm64e.deb
+Size: 378564
+MD5sum: 10a8501a4c602e891eba5740c670cf86
+SHA1: c53bf4f43b862ab05509ff82c2ad72083b1ab425
+SHA256: 1d08ccd62149d593b1777006d9578fff9b7260fd29cf7b49ea7bd3359db987fa
+SHA512: 79c3d14ae2f7c83784b651badc76443cd6088cdcb6605df0e6772a8a95cc6c56062ecac8ee7d9247f9bc6f2585df70efc41a47c029334d229ad0b4b75c96f9d1
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+Tag: purpose::uikit, compatible::ios14
+Name: QL 清理
+Author: 来了老弟
+
+Package: cn.llld.snapshottool
+Architecture: iphoneos-arm64e
+Version: 4.4
+Section: rootless应用插件
+Maintainer: 来了老弟
+Installed-Size: 1092
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
+Size: 524694
+MD5sum: 92e255089c8217ea6bf7e49455c998db
+SHA1: a4e22266ce6c43af8913216b1b1f1319cf07a701
+SHA256: 79ff4e191639ea89ee045d003bd176c6c74b10b184a478d79cf86ad198ac6ba7
+SHA512: 8fd57847578512900a3df350538471a3bb6bf308a01940f80993d582eb72835ab40c01129164feebeae09726456901d7e7546af3d9be45edf9fb905a23a5bda8
+Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。***(商店应用有百万千万级，非100%应用或场景支持，不可能挨个应用测试)***
+Name: STTool
+Author: 来了老弟
+Icon: file:///var/jb/Library/PreferenceBundles/SnapshotToolprefs.bundle/icons-llld/SnapshotTool.png
+SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
+
+Package: cn.zqbb.jailfools
+Architecture: iphoneos-arm64e
+Version: 5.2.1
+Section: Applications
+Maintainer: zqbb <zqbbzz@gmail.com>
+Installed-Size: 16700
+Depends: firmware (>= 15.0)
+Filename: debs/cn.zqbb.jailfools_5.2.1_iphoneos-arm64e.deb
+Size: 4600858
+MD5sum: 73f6cb523e0cd908b4a071849b6b2594
+SHA1: 61b474f5bbe46a22749dbb5174438dd315e17729
+SHA256: cb68b669ce9f8fd79f0faf327c8b7d5d609824df9506285dcd10da4c621dcc8a
+SHA512: 1d48b149588034c162c51c9360b252aca5d99d5a52c3a44d4bf075f2221e65fb1e059368e134dd49076e283e5292990afa26eed386c57f24fe08e88d4ab71b49
+Description: Give me 108 yuan.
+Name: JailFools
+Author: zqbb <zqbbzz@gmail.com>
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.jailfools
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.jailfools.png
+
+Package: com.25mao.BubbleBox
+Architecture: iphoneos-arm64e
+Version: 1.0-7
+Priority: optional
+Section: 微信插件
+Maintainer: admin@25mao.com
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.25mao.bubblebox_1.0-7_iphoneos-arm64e.deb
+Size: 4879196
+MD5sum: 20fa7c2e03b2b56018a77349cd2a5ded
+SHA1: 8f8ad10e01b7106faa4f74c0e72e10c4832799eb
+SHA256: f9823783fcb19a45e0429793fba075f8609bdb665e620296743106324f58df2d
+SHA512: b6fd9a3ddd4d5007319d5d802cc5896820d65b1dfbef735c7546a4fd27b12e929e055dd201e3d083a0e836ce78ab48a02185aa2750e85b86018b6acf4714fa2b
+Description: 微信气泡插件
+Name: 气泡盒子
+Author: Mao
+Sponsor: admin@25mao.com
+
+Package: com.25mao.leftpan.rootless
+Architecture: iphoneos-arm64e
+Version: 2.0
+Priority: optional
+Section: Rootless
+Maintainer: admin@25mao.com
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.4)
+Filename: debs/com.25mao.leftpan.roothide_2.0_iphoneos-arm64e.deb
+Size: 40572
+MD5sum: fab1d24c5a7ef8d550ec01faaafa9172
+SHA1: 6bba75f17e491e3f1be665b9c750953dd86dd123
+SHA256: bd869c1d71c0c81ea277c387161afe7c683b366654d4cb071b87a6935771fabc
+SHA512: e21aa4963652cc8643845f22e681c67a5b8020052bb2267bae0c4a53c54bf3a33f75157145fd10cc14f261a07260e978cfde803cd58541875118ffd638a49ac5
+Description: 左滑返回上一页面
+Name: 左滑返回-Rootless
+Author: Mao
+
+Package: com.25mao.wcplugins.rootless
+Architecture: iphoneos-arm64e
+Version: 0.1-6
+Priority: optional
+Section: Rootless
+Maintainer: admin@25mao.com
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0)
+Filename: debs/com.25mao.wcplugins.rootless_0.1-6_iphoneos-arm64e.deb
+Size: 17980
+MD5sum: ebc1cf7a16cc5defd3c73eb9d5215c53
+SHA1: ac9f94c00bee3e1199b0062d702bee847d1902d4
+SHA256: 20a13f073ff9a4fbed70eeb556c1919be8ff9bd98ad7c6f14dbfa835ea838305
+SHA512: 85d91de3f331eb65d94c51063e4a0d0de88560a0e4de8b138908ad7f22e48061938537a6b2f5fab9308cd25f4d3ff3da2b152115ee98ed09a7d99a97a8db0fa4
+Description: 插件管理-Rootless
+Name: 微信插件管理-Rootless
+Author: Mao
+Sponsor: admin@25mao.com
+
+Package: com.34306.duobar
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: Tweaks
+Maintainer: Little 34306
+Installed-Size: 388
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.34306.duobar_1.1.6_iphoneos-arm64e.deb
+Size: 32880
+MD5sum: 82e16857efaf1163ef19dbda71b93a1c
+SHA1: d04081ab1ee82712a75537077c7050553bf00c4e
+SHA256: aa12352af8fc275d692b7cbd07b6867acf91bce8b0d14f05b665db07fff4c06b
+SHA512: 169d32dcfbb520639601b69cb0c3cdbc8614cf3a09a78bc96f85c54a9deb166c6d2edebfc96c7026ba220bbe2c0e71a7af56a6e31542bf4a0d8934282bcb9bc5
+Description: Combined iPhone Duo-style status bar indicator (Wi-Fi + Cellular + Battery in one circle)
+Name: DuoBar
+Author: 34306
+
+Package: com.Axs.floating-view
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6
+Section: 分屏插件
+Maintainer: Axs
+Installed-Size: 2700
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1774688
+MD5sum: cf054577677a9bc1f3d5488eff02b6bd
+SHA1: c78c2540b42681c4267301fcf7e57f0720bfa0cc
+SHA256: 919d760dcca7949a4821e70ea141e34303efb4372ec2335880c17a1d3f17a1bf
+SHA512: 08506db75ff6c2108ef8321d7d23b9878589e6497b7c1f3bd65bd8d6afb5e86ff8d554f6064cfdc077094450f04f3dbc3adbc67e125f679d74e0001d02f4cdab
+Description: 温馨提示:
+  * 1、仅供个人备份与学习研究使用。
+  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
+  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
+  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
+  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
+Name: Fv分屏破解版
+Author: be-huge
+Icon: https://axs66.github.io/pro/icon/svp.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
+
+Package: com.gtok
+Architecture: iphoneos-arm64e
+Version: 1.7
+Section: Tweaks
+Maintainer: g_tweaks
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate | substitute | libhooker | ellekit
+Filename: debs/com.gtok_1.7_iphoneos-arm64e.deb
+Size: 1712722
+MD5sum: 8850edf0f269264a947adf2367002e1b
+SHA1: 8d6e9bef009f00bac2b11ea7ed768dedcf5140e0
+SHA256: 9f5f4c637f190dd2f569fb6c817b804eb947cb909be7a02afceb06194544d36f
+SHA512: 0010228205e6547f8851f20a5b7665d318d497cd693f0112591415569c0f5f160be40ee4843a00a20d597e4d5baae5b544a3a30131ba85da37bbb5f4409e2647
+Description: GTok for TikTok by t.me/g_tweaks
+Name: GTok
+Icon: https://iili.io/CPAuDkN.png
+Author: g_tweaks
+
+Package: com.iosdump.appdata
+Architecture: iphoneos-arm64e
+Version: 2.7.5
+Section: Tweaks
+Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: debs/com.iosdump.appdata_2.7.5_iphoneos-arm64e.deb
+Size: 3950972
+MD5sum: 40ddc81b1b68b6986a140249a548e1a3
+SHA1: 09309a4237d83460527eb8a34bcf08a48044fe9c
+SHA256: 422c963b9ed8535459b0b3c49b44a9e0708e6e3eb0007e76c361ef79364c6b0a
+SHA512: 13701fa2a15bf40ce48dc30371f0e9bac6f2680e479b776e05091b1a5eafed0a9e70b2bab3393d56ca4b47ea817e75480014c968ca4aa3d9f661c17eadc3f21b
+Description: 在主屏幕查看应用数据与管理应用
+Name: AppData
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+
+Package: com.iosdump.freegrid
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.iosdump.freegrid_0.0.1_iphoneos-arm64e.deb
+Size: 13756
+MD5sum: 0dcfc05b194e7dd11076b2be1e5b60d0
+SHA1: 8024317c2d6d96798e4dd6c4a0885d1cb9047024
+SHA256: 371982b8adc93bf9432e3f61e651eb377b7c5a7582b6e42a628da54d9d94df99
+SHA512: 087807384db3c30f8dd9bbfc6c3de90902056e325457c07346831c22d0f150fca0406efdd73adc4b2362ed4482bce56b27851a7d8c4cbef6649e68874d3c1569
+Description: 桌面图标随意摆放，仅支持 iOS 17
+Name: FreeGrid
+Author: iosdump
+
+Package: com.iosdump.shellx
+Architecture: iphoneos-arm64e
+Version: 11.0
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 20244
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: debs/com.iosdump.shellx_11.0_iphoneos-arm64e.deb
+Size: 4456960
+MD5sum: 41ef36de218802c1aa9307377682e06d
+SHA1: f7123e56ea741452301cbec1ee6ef4e7fc60b634
+SHA256: 6468abc3f589f3450ffb501feecc0658fafcbcd7579be5921be97c11caeb04b4
+SHA512: 6e9666cf3dcc585b52d9e0e5e126de930744da548d35b3a35ab199264b3d6c3929aeec4fe402239194235b553e564f3255c21c5d6a1ab1db6cf91664d3e04798
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Name: SHELLX
+Author: iosdump
+
+Package: com.iosdump.shellx
+Architecture: iphoneos-arm64e
+Version: 11.3
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 11452
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
+Size: 2601634
+MD5sum: 875d7936255d0996660a65e605aa1d06
+SHA1: 995a1741bdeba8f0177736626107c88e10e64085
+SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
+SHA512: f2ef597cfd261d637972a59226fb476062f8f63ea8eb01096489533f4bbfbe42e1cecabbe570a58ad01c0112780550ad69730c2011039e023ae78e3f0ad7d700
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Name: SHELLX
+Author: iosdump
+
+Package: com.lclrc.squidgesturepro
+Architecture: iphoneos-arm64e
+Version: 2.7.6
+Section: Tweaks
+Maintainer: SquidForce
+Installed-Size: 6636
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.lclrc.squidgesture
+Filename: debs/com.lclrc.squidgesturepro_2.7.6_iphoneos-arm64e.deb
+Size: 5332220
+MD5sum: 73253c5b7bbd7b8a15b550718b50826b
+SHA1: b008203fe0d122b49a17ce524326c4100c514841
+SHA256: 7ea0b037500934c1b6c2693cc3b2bae10ec1f588413693d6c4dbd5f2a91c94ea
+SHA512: 94a60a27dad1b16eb02f0922f907877e8b24fe5a28a1feae7d72f9b1a243ef9d82e91be8bfc623b6283c275ad8435542a827b8b4f93e35061579ac397631251d
+Description: Gestures
+Name: SquidGesture Pro
+Author: SquidForce
+
+Package: com.netskao.qqnotiavatar
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 236
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.netskao.qqnotiavatar_1.2-3_iphoneos-arm64e.deb
+Size: 45516
+MD5sum: 24fad43a3519107fcd534ac2bdc8339f
+SHA1: aff05ec91c1be449e0ecbaf974ba23a36fdcad98
+SHA256: 07f9338e6ac9a9e11566bb04d5805ffb84459c30ef4e10bbf5ac482475c2dc86
+SHA512: 1c0bbd7492322d6e559620b60a9ed23be64181ac4df0946f741a06767eef01f4197e1bea887f81bdeceaaddd4391007350cdad84817c258e5181d3d2aa3b78c4
+Description: Display Notification Avatars for QQ App using iOS15+ APIs
+SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.qqnotiavatar
+Name: QQNotiAvatar
+Author: Netskao
+
+Package: com.netskao.storeswitchaccounts
+Architecture: iphoneos-arm64e
+Version: 1.1-4
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 460
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64e.deb
+Size: 137600
+MD5sum: dc292f323d9007621e0c8f54c9f2d57e
+SHA1: 29098e9949bbeca82555e0c02756c72e2ac05e4a
+SHA256: 86ebcf103a34acaddb2aa80c1c0888e13f43aa3b008e1abeedf2e10387b02c08
+SHA512: e672e0addedb4c27dc779ef3647045304f8f7f8375b5964e7c5b7f110ee6c3a55720dd7764eaa93065aa68fb74cbc93c996bbb3c5ee7b3de300bb3916e81dbe3
+Description: Conveniently switch between logged-in accounts, long press the desktop AppStore icon to switch
+SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.storeswitchaccounts
+Name: StoreSwitchAccounts
+Author: Netskao
+
+Package: com.netskao.wcdisablehotupdates
+Architecture: iphoneos-arm64e
+Version: 1.1-3
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 72
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/com.netskao.wcdisablehotupdates_1.1-3_iphoneos-arm64e.deb
+Size: 2176
+MD5sum: ad2b5444a900dfa49d32b0d96bf2944e
+SHA1: e00614d0d9304f9d6364283552e0bda96253327f
+SHA256: 1a7eef3b68bcd5003532df492d479f42cdcf41f2a45172536f6f9abd0f4e2cd5
+SHA512: cc3bc46b2517e7ac384458035812de0bce809309560f28c9a0782a263820e65e6141a78bb341eb1872f1a157fcbe8e0d162e3718fd472407b61e425acddddf70
+Description: 微信禁用热更新, 减少热更新频繁导致的杀后台。搭配Hello memory status使用效果更佳。
+Name: 微信禁用热更新
+Author: Netskao
+
+Package: com.netskao.wechatextension
+Architecture: iphoneos-arm64e
+Version: 1.1-2~50
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 56952
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.netskao.wechatextension_1.1-2~50_iphoneos-arm64e.deb
+Size: 41543126
+MD5sum: 51ba8a9c2a9eb9a194c2e2563d5446b9
+SHA1: 85382d6cf6e74b4d5d7160bbca7444b5f93cbbe0
+SHA256: 4718673da6f5cbd5d541275641161b4c8769eb6bc5a02e6bc4687997ce2742b9
+SHA512: 03f8caf246e532f2313a8bc0cb1dfc6d4038c948f9bf540a5be20100b8d37dfc01dc24cf0db4a619f20e1ed9c3363acd5da5800734be70d465fc88fa3a75baff
+Description: 微信扩展, 仅支持8.0.56及以上版本, 设置位于微信-设置
+Name: 微信扩展
+Author: Netskao
+
+Package: com.opa334.trollstorelite
+Architecture: iphoneos-arm64e
+Version: 2.1.1-1
+Section: Applications
+Maintainer: opa334
+Installed-Size: 3844
+Filename: debs/com.opa334.trollstorelite_2.1.1-1_iphoneos-arm64e.deb
+Size: 1739500
+MD5sum: d47682640599305df16c5a29e17bcd08
+SHA1: f01bfd3128120b9bf254b520e5458b639f13d263
+SHA256: a606e0576be5d508ff92a4d842b49698088889b85fb3ceeee43f4269ee03e376
+SHA512: ccaae845c3278358929ff06da4f38c86179767494c4e3945042c636c2e20f3ffd38ff39750bfa85c2714d5ba5cdaae891e0587aa01426dab11198dbca5b717f9
+Description: TrollStore for RootHide jailbroken iOS
+Name: TrollStore Lite (RootHide)
+Author: opa334
+
+Package: com.squidforce.squidextender
+Architecture: iphoneos-arm64e
+Version: 3.7.4
+Section: Tweaks
+Maintainer: SquidForce
+Installed-Size: 10136
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/com.squidforce.squidextender_3.7.4_iphoneos-arm64e.deb
+Size: 6935890
+MD5sum: 1dac60b256af3bd8654295db9f0a3b2b
+SHA1: 5a10523446d5a5f43b765b0dea8305ff83c7a7b0
+SHA256: ff41cd5405fa1000074558c194b8ca3898a3134ed71c02834a034e45943690ac
+SHA512: d72d38ab5ee55fc49e3483f928b11f9f928bed4656d19f998ccec0bd468b39d24bb04df707f37c088610c31f39bc434b1712be9b20832e8c68ec8e57c769a205
+Description: Extend your keyboard to be more POWERFULL!
+Name: SquidExtender
+Author: SquidForce
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.0-8
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.0-8_iphoneos-arm64e.deb
+Size: 222582
+MD5sum: 5f9c6f6c84fb89a7b6ab06f50a54eb78
+SHA1: 8aaa8065b20769aad9a804f78c2892e1e6314286
+SHA256: 6cf43c6db6ace7b818fffd167026f9c5801778048c011aab0997661835a1e11b
+SHA512: 0484cc0addf0f7c45092bb721cca9f35943fe3a82265048aed4792f65e5469abab48c15fc08d3bc6b41bc63c74b9b0cbe7319846f4bf2c057de495e4a2b568d1
+Description: A lightweight clipboard panel for iOS.
+Name: CopylogX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.1-0
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.1-0_iphoneos-arm64e.deb
+Size: 77762
+MD5sum: e3e617fabb249fbbd86ac03501d523e8
+SHA1: 1d6be329f7aa31dcc5b0ff8d0ffda9c037e9f087
+SHA256: cbd0ad027c11be81fd944877b7f6a1bb535fe9605182bb6475667f88dbabcecc
+SHA512: e488cab4455e3b566775545b75c84a2851d75f9804b5264eafd118dbeba67773b78e98c5d37178b544f3a24d8062e468dfe8293e4d48283c8efab47da7083aac
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 392
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 17.0)
+Filename: debs/com.wkk.onestepx_1.0-1_iphoneos-arm64e.deb
+Size: 101024
+MD5sum: 00b0ecd653518e76098bb9996810efbc
+SHA1: 1c9f10e094a2411bcd75bef85ff6206f0aed8a7d
+SHA256: 506203bcf2b034add260c8c682ed2f238e6efdefa5e9eec59700149896aa6e33
+SHA512: 148675ef18fd20df1fe94e4eb19098dccd2e9fc01c16be0ada3c9092f8922474c16c08cef3036cf82596435cf737954655635844294df5b1782ce46e7a87a161
+Description: 为 iPhone 操作按钮提供独立的短按与长按动作。
+Name: OneStepX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.wechatx
+Architecture: iphoneos-arm64e
+Version: 2.2-1
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 15852
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wechatx_2.2-1_iphoneos-arm64e.deb
+Size: 4054302
+MD5sum: 1c7297fc3848f009d18a2220deb991a2
+SHA1: 3e8a73cb2b650efa0c5777387a838f59148fbaa9
+SHA256: ccdb4b64693cd2a8ca1a2f5738ea751ab075deefebf70a41dcfcc282ac4d603c
+SHA512: d1226cb9dffed8c8216f108775c5f010931e0494f66d043adbc66a02c1a1f24c0520731756c23bf5543243c5f0f6cd4952e33b24ff28bf2e21637b00abcdb3de
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Name: WeChatX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
+Package: com.xuuz.douyinhelper
+Architecture: iphoneos-arm64
+Version: 2.2-5
+Priority: optional
+Section: Tweaks
+Maintainer: XUUᶻ
+Installed-Size: 17608
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.xuuz.douyinhelper_2.2-5_iphoneos-arm64.deb
+Size: 6803476
+MD5sum: fe5ad861e38dcd651708c4111fb0370e
+SHA1: c9492ee406f838d1edf55aecc0a57fd624f1672d
+SHA256: 81a20162d307c60876e451bc290ddd8ad3e675e14a06d8dbfc0c168c58523071
+SHA512: 906064be470ec919dd7f485ca537995ff4eafd0ca1338dfef5a156c10d31d5907423662d4b6c76749e984b0afcabb17856909fe30b12c994cd50c2f9ae642082
+Homepage: https://tc.uddz.cc/xuuz
+Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
+Name: 抖音助手
+Author: XUUᶻ
+
+Package: com.xuuz.douyinhelper
+Architecture: iphoneos-arm64e
+Version: 2.2-6
+Priority: optional
+Section: Tweaks
+Maintainer: XUUᶻ
+Installed-Size: 17640
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.xuuz.douyinhelper_2.2-6_iphoneos-arm64e.deb
+Size: 18607002
+MD5sum: 37d89f45d4463ca1d884540ac2bcfae3
+SHA1: 2940046ad44d6bb1b311d1b2623768d222e21cee
+SHA256: ed505434bd5786124de06d39468c632035815a5c29342ce7a0b5f9b94798e7bf
+SHA512: 7ce8f390feb9933e7786b1034a12438329c421b8b8ea7c204e4bf843b3780101c6c6fa38815d4cc1e7d12279c9a43c4081dd11c86684fa8c166842f132bda96a
+Homepage: https://tc.uddz.cc/xuuz
+Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
+Name: 抖音助手
+Author: XUUᶻ
+
+Package: con.twigalaxy
+Architecture: iphoneos-arm64e
+Version: 1.1.4
+Priority: optional
+Essential: no
+Section: Tweaks
+Maintainer: DeNsot
+Provides: con.twigalaxy
+Pre-Depends: rootless-compat(>= 0.9)
+Conflicts: con.twigalaxy
+Replaces: con.twigalaxy
+Filename: debs/con.twigalaxy_1.1.4_iphoneos-arm64e.deb
+Size: 435868
+MD5sum: 9f87dd9bd8f7d05862a995939393f8e3
+SHA1: 9f375c1a3fbbe6081bf7350913fef8c76c4067fd
+SHA256: d7a62e8322c84334b07365b9bf8505fca4ae271167b8c99c01b9ba64baa4af75
+SHA512: 49bbdcc3932239e662d3e976966e5d1761a4910363300c52d846a31198dabadafe674adf0615ad5b032eca93aeb9fcaefe62356d97b657617bbe8f39e29457de
+Description: 1
+Name: TWIGalaxy
+Author: DeNsot
+
+Package: jp.dcsyhi.culprit
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Utilities
+Maintainer: Dcsyhi
+Installed-Size: 500
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>=15.0)
+Filename: debs/jp.dcsyhi.culprit_1.0.2_iphoneos-arm64e.deb
+Size: 180010
+MD5sum: 3c29b9b005e94bdb564731bb82893b97
+SHA1: 5028e9d12bdf3f09be9a39310f308f60bc9e6002
+SHA256: f2e669c98e93233a7bea5bf2a7d0053a4b2bcb2983efa22ff47e8088068d0cc3
+SHA512: ab494d77d639da0420b3f22232d024764aeb14db87db5e49a30505427a6abef5ddef541b95a33a8b7084d803fac5d9e13566c91198eaff793ba221837d58b3bf
+Description: Crash reports grouped by process. Colored presentation informed by slog (Ethan Arbuckle, https://github.com/EthanArbuckle/slog).
+Name: Culprit
+Depiction: https://dcsyhi1998.github.io/depiction/Culprit.html
+SileoDepiction: https://dcsyhi1998.github.io/Sileodepiction/Culprit.json
+Icon: https://dcsyhi1998.github.io/icons/Culprit/Culprit.png
+Author: Dcsyhi
+
+Package: qqantirecall.x
+Architecture: iphoneos-arm64e
+Version: 1.6.2
+Section: Tweaks
+Maintainer: 𝙓
+Installed-Size: 1148
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/qqantirecall.x_1.6.2_iphoneos-arm64e (1).deb
+Size: 515824
+MD5sum: 800d51d347ed7dc5014560b79a148376
+SHA1: e683a0dc9cc89e158f39982ce02dbf8e1c48015c
+SHA256: c533f840ec61f3d11be3b705c8771987da565c4c4813199e11b8e17201000866
+SHA512: c92d4c42a739e4402b2168e5948ba977c1842a9aa54fc5ab106a2d6010901f8d36ee5217a335fc510217eb84893a496c6e222d7b417e2822f1d98f64ebeae8b7
+Description: 模块入口位于QQ内设置: NTQQ_AntiRecall
+Name: NTQQ_AntiRecall
+Author: 𝙓
+
+Package: com.tencent.themebox
+Architecture: iphoneos-arm64e
+Version: 3.0.3
+Section: Tweaks
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/主题盒子3.0.3_roothide（隐根）.deb
+Size: 9172256
+MD5sum: c091b420e5012eb188846ad761808efa
+SHA1: fc45173e335902a69828b777a8b124c2ca880875
+SHA256: a317aa75017c0f02b9c4bd27be2cb8eff765f3955692854c6a9c0ec1a437ff9f
+SHA512: 009cd72eacdb50b1c8017d09087db4299e57cafb50544841573f40b0f8d8e151deaf7e832ef490b26e60aea27a0ee1f07bcf9b9b2af45af824f82de73603dbea
+Description: 微信主题盒子
+Name: 主题盒子
+Author: Mao
+
+Package: com.tencent.themebox
+Architecture: iphoneos-arm64e
+Version: 3.0.9
+Section: Tweaks
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/主题盒子3.0.9_roothide（隐根）.deb
+Size: 10044776
+MD5sum: 599e2ee49b958eecbd6e9ec1bc1f0294
+SHA1: 77b40985dbfd3e7800dc38d32a8b490732cfcc70
+SHA256: fa9efe955cf083148da43d0fc373cf30e052358f5dae9ae90d564c7300eeca48
+SHA512: 469c5cbdba2a9f5660470b8a4ac03addae49559ccad68651eed5b1157a8ba66f928bc79be51aca61df5e5dac288b342486340cfc6eda58c29d6fb949e072c9c9
+Description: 微信主题盒子
+Name: 主题盒子
+Author: Mao
+
+Package: cn.llld.biaoji
+Architecture: iphoneos-arm64e
+Version: 1.6
+Section: rootless插件
+Maintainer: 来了老弟 X: h_h_x_t
+Installed-Size: 164
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/截图标记-rootless_1.6定制包-arm64e.deb
+Size: 52720
+MD5sum: 865ba6bf572c4a44f3190e4ece644aa7
+SHA1: 8d83eb10a1fd17f4d69e639e240546c78a1490c8
+SHA256: d2be9e34764acefc9b9a8716de76fd96218ac366680749e3f966786e52bf0edc
+SHA512: 5b492342a124a3516b6a084b61ca6a2b7acacbe4fdba08ebf692b578478659969299748d51a510a63d4e314d528267af641b85c237f1e533c6065616be457b3b
+Description: 给Snapper 或stayShot插件增加标记功能，快速对图进行箭头，打码，复制，方块，涂鸦，保存，高亮，文字等，免去了装第三方软件或者跳转程序的繁琐，14-17可用，改屏幕图标在插件目录下Library/MobileSubstrate/DynamicLibraries/biaoji/pencil.tip.crop.circle.png，设置里图标名为Settings-biaoji.png
+Name: 截图标记-rootless
+Author: 来了老弟 X: h_h_x_t
+
+Package: aweme.x
+Architecture: iphoneos-arm64e
+Version: 2.6.2
+Section: Tweaks
 Maintainer: 𝙓
 Installed-Size: 11908
 Pre-Depends: rootless-compat(>= 0.9)
@@ -12,179 +755,15 @@ Size: 10026260
 MD5sum: ebe33e07814f61df27aae32225070c6c
 SHA1: c8d56da88614d3461554f51eb233242e5d7522ab
 SHA256: 5f0c797ecebff9752e03839eefcf13018a32ec617b9251236023c390b80f548f
-Section: Tweaks
+SHA512: f813c4025ab33db9f6c6cceefec17702dcdf096b4b2c38182021b6da7ed20729922cfd82a4d42fc4df26fd18c4a4ca84881701c92480e10288cc7fed2d69c9fc
 Description: 自用
-Author: 𝙓
 Name: 抖音图层
-
-Package: cn.llld.biaoji
-Version: 1.6
-Architecture: iphoneos-arm64e
-Maintainer: 来了老弟 X: h_h_x_t
-Installed-Size: 164
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/截图标记-rootless_1.6定制包-arm64e.deb
-Size: 52720
-MD5sum: 865ba6bf572c4a44f3190e4ece644aa7
-SHA1: 8d83eb10a1fd17f4d69e639e240546c78a1490c8
-SHA256: d2be9e34764acefc9b9a8716de76fd96218ac366680749e3f966786e52bf0edc
-Section: rootless插件
-Description: 给Snapper 或stayShot插件增加标记功能，快速对图进行箭头，打码，复制，方块，涂鸦，保存，高亮，文字等，免去了装第三方软件或者跳转程序的繁琐，14-17可用，改屏幕图标在插件目录下Library/MobileSubstrate/DynamicLibraries/biaoji/pencil.tip.crop.circle.png，设置里图标名为Settings-biaoji.png
-Author: 来了老弟 X: h_h_x_t
-Name: 截图标记-rootless
-
-Package: cn.llld.ql
-Version: 1.3.10
-Architecture: iphoneos-arm64e
-Maintainer: 来了老弟
-Installed-Size: 860
-Depends: firmware (>= 14.0)
-Filename: debs/cn.llld.ql_1.3.10_iphoneos-arm64e.deb
-Size: 378564
-MD5sum: 10a8501a4c602e891eba5740c670cf86
-SHA1: c53bf4f43b862ab05509ff82c2ad72083b1ab425
-SHA256: 1d08ccd62149d593b1777006d9578fff9b7260fd29cf7b49ea7bd3359db987fa
-Section: System
-Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
-Tag: purpose::uikit, compatible::ios14
-Author: 来了老弟
-Name: QL 清理
-
-Package: cn.llld.snapshottool
-Version: 4.4
-Architecture: iphoneos-arm64e
-Maintainer: 来了老弟
-Installed-Size: 1092
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
-Size: 524694
-MD5sum: 92e255089c8217ea6bf7e49455c998db
-SHA1: a4e22266ce6c43af8913216b1b1f1319cf07a701
-SHA256: 79ff4e191639ea89ee045d003bd176c6c74b10b184a478d79cf86ad198ac6ba7
-Section: rootless应用插件
-Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。***(商店应用有百万千万级，非100%应用或场景支持，不可能挨个应用测试)***
-Author: 来了老弟
-Icon: file:///var/jb/Library/PreferenceBundles/SnapshotToolprefs.bundle/icons-llld/SnapshotTool.png
-Name: STTool
-Sileodepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
-
-Package: cn.zqbb.jailfools
-Version: 5.2.1
-Architecture: iphoneos-arm64e
-Maintainer: zqbb <zqbbzz@gmail.com>
-Installed-Size: 16700
-Depends: firmware (>= 15.0)
-Filename: debs/cn.zqbb.jailfools_5.2.1_iphoneos-arm64e.deb
-Size: 4600858
-MD5sum: 73f6cb523e0cd908b4a071849b6b2594
-SHA1: 61b474f5bbe46a22749dbb5174438dd315e17729
-SHA256: cb68b669ce9f8fd79f0faf327c8b7d5d609824df9506285dcd10da4c621dcc8a
-Section: Applications
-Description: Give me 108 yuan.
-Author: zqbb <zqbbzz@gmail.com>
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.jailfools.png
-Name: JailFools
-Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.jailfools
-
-Package: com.25mao.BubbleBox
-Version: 1.0-7
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.25mao.bubblebox_1.0-7_iphoneos-arm64e.deb
-Size: 4879196
-MD5sum: 20fa7c2e03b2b56018a77349cd2a5ded
-SHA1: 8f8ad10e01b7106faa4f74c0e72e10c4832799eb
-SHA256: f9823783fcb19a45e0429793fba075f8609bdb665e620296743106324f58df2d
-Section: 微信插件
-Priority: optional
-Description: 微信气泡插件
-Author: Mao
-Name: 气泡盒子
-Sponsor: admin@25mao.com
-
-Package: com.25mao.leftpan.rootless
-Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.4)
-Filename: debs/com.25mao.leftpan.roothide_2.0_iphoneos-arm64e.deb
-Size: 40572
-MD5sum: fab1d24c5a7ef8d550ec01faaafa9172
-SHA1: 6bba75f17e491e3f1be665b9c750953dd86dd123
-SHA256: bd869c1d71c0c81ea277c387161afe7c683b366654d4cb071b87a6935771fabc
-Section: Rootless
-Priority: optional
-Description: 左滑返回上一页面
-Author: Mao
-Name: 左滑返回-Rootless
-
-Package: com.25mao.wcplugins.rootless
-Version: 0.1-6
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 5.0)
-Filename: debs/com.25mao.wcplugins.rootless_0.1-6_iphoneos-arm64e.deb
-Size: 17980
-MD5sum: ebc1cf7a16cc5defd3c73eb9d5215c53
-SHA1: ac9f94c00bee3e1199b0062d702bee847d1902d4
-SHA256: 20a13f073ff9a4fbed70eeb556c1919be8ff9bd98ad7c6f14dbfa835ea838305
-Section: Rootless
-Priority: optional
-Description: 插件管理-Rootless
-Author: Mao
-Name: 微信插件管理-Rootless
-Sponsor: admin@25mao.com
-
-Package: com.34306.duobar
-Version: 1.1.6
-Architecture: iphoneos-arm64e
-Maintainer: Little 34306
-Installed-Size: 388
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.34306.duobar_1.1.6_iphoneos-arm64e.deb
-Size: 32880
-MD5sum: 82e16857efaf1163ef19dbda71b93a1c
-SHA1: d04081ab1ee82712a75537077c7050553bf00c4e
-SHA256: aa12352af8fc275d692b7cbd07b6867acf91bce8b0d14f05b665db07fff4c06b
-Section: Tweaks
-Description: Combined iPhone Duo-style status bar indicator (Wi-Fi + Cellular + Battery in one circle)
-Author: 34306
-Name: DuoBar
-
-Package: com.Axs.floating-view
-Version: 1.6.0-6
-Architecture: iphoneos-arm64e
-Maintainer: Axs
-Installed-Size: 2700
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
-Size: 1774688
-MD5sum: cf054577677a9bc1f3d5488eff02b6bd
-SHA1: c78c2540b42681c4267301fcf7e57f0720bfa0cc
-SHA256: 919d760dcca7949a4821e70ea141e34303efb4372ec2335880c17a1d3f17a1bf
-Section: 分屏插件
-Description: 温馨提示:
-  * 1、仅供个人备份与学习研究使用。
-  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
-  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
-  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
-  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
-Author: be-huge
-Icon: https://axs66.github.io/pro/icon/svp.png
-Name: Fv分屏破解版
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
+Author: 𝙓
 
 Package: com.HBWechatHelper.ailun
-Version: 2.1.5
 Architecture: iphoneos-arm64e
+Version: 2.1.5
+Section: Mao
 Maintainer: HuangBai <QQ:1343309363@qq.com>
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
@@ -193,544 +772,8 @@ Size: 19740558
 MD5sum: 18109c74d3e510da6a8ad6a4d6e3b18e
 SHA1: 90f4a11af887a51f439e111028c357c96dcd8836
 SHA256: 84e049e595a6006b0ba1a24c17e081bc9d6d2079f5d28893b9794b68a75c4a83
-Section: Mao
+SHA512: 813e7a447ec9320984317c7736cafa94c24050314e60054c617434be411631666bbdc9851b3eda112f4a1a9f36950524a9d57b386557f4895018925194b7875f
 Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
-Author: HuangBai <QQ:1343309363@qq.com>
 Name: 黄白助手(微信插件)-Rootless
-
-Package: com.dao.neofreebird.bht
-Version: 7.4.0
-Architecture: iphoneos-arm64e
-Maintainer: NeoFreeBird
-Installed-Size: 11540
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: debs/NFB_7.4.0_iphoneos-arm64e.deb
-Size: 4115370
-MD5sum: 06bf76b7bd6a4bf79312e2a137d2e88e
-SHA1: 3c649d13ccf0dfa43d5c961f9c330a7b6def4898
-SHA256: c445225968bf3ba81f1fe396de007c0cf7a1c73afcda68c0de9cd49910426a7c
-Section: 嗨-工具
-Description: NeoFreeBird 推特增强插件。
-Author: NeoFreeBird
-Name: NeoFreeBird(RootHide)
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.gtok
-Version: 1.7
-Architecture: iphoneos-arm64e
-Maintainer: g_tweaks
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 14.0), mobilesubstrate | substitute | libhooker | ellekit
-Filename: debs/com.gtok_1.7_iphoneos-arm64e.deb
-Size: 1712722
-MD5sum: 8850edf0f269264a947adf2367002e1b
-SHA1: 8d6e9bef009f00bac2b11ea7ed768dedcf5140e0
-SHA256: 9f5f4c637f190dd2f569fb6c817b804eb947cb909be7a02afceb06194544d36f
-Section: Tweaks
-Description: GTok for TikTok by t.me/g_tweaks
-Author: g_tweaks
-Icon: https://iili.io/CPAuDkN.png
-Name: GTok
-
-Package: com.huami.WCPulse
-Version: 1.6-7
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.6-7-arm64e.deb
-Size: 6107278
-MD5sum: 6001394122110e333f2f5b5d3cbb8080
-SHA1: 5c8c463ddcc7fae49facaee43a9b89cedab26a0c
-SHA256: 5073ef47b1e5266c24890f57b97bf3e86d311617977c08cdbbbd406a014e4fe1
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.huami.WCPulse
-Version: 1.6-8
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.6-8-arm64e.deb
-Size: 6135682
-MD5sum: 2562c2da11d35c15c966e8e6d17e78a4
-SHA1: eebbd918f5ac47eac40dc651eccd75e599511ef6
-SHA256: c1caa738b356bf061c8b6fe42e0fbec61dacb0d7048e3b9d59d3e1e3c911b28c
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.huami.WCPulse
-Version: 1.6-9
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.6-9-arm64e.deb
-Size: 4850944
-MD5sum: fa2e2690ade341302b7f63cdacb724fc
-SHA1: 6fef9230b7365b39d1e2f68add02e9095f9c9636
-SHA256: 178c3cc0916e0b6d3a718f1a7a8de8c170a1828b7ae2defc5f41ea53ed437cce
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.huami.WCPulse
-Version: 1.7-1
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.7-1-arm64e.deb
-Size: 4892374
-MD5sum: c8b7453bb6e8798b94d871cf04e920f5
-SHA1: b3fcf4a2b5dce5e086b5a3ac9e24e6615d0339cc
-SHA256: c10f40785dd96dd8fa12494d579ea6ca7278d55277bdcfeaa09ced389db6a0fd
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.huami.WCPulse
-Version: 1.7-2
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.7-2-arm64e.deb
-Size: 4919944
-MD5sum: bb73b7707e34c740ecfa38e0d3d39c90
-SHA1: f9bf17070cc026e408c1c9b63dc6f9145563bb8b
-SHA256: f0a7b6cee3a426ec274b969f16861b9bceeaee53111a5dab1b077afaf8116f4c
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.huami.WCPulse
-Version: 1.8-1
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPulse_1.8-1-arm64e.deb
-Size: 3313374
-MD5sum: 6b30b790ce9121ea719c22cbe8fd13e5
-SHA1: 050c7c960c48dc04973e44f0afb741a2f49a2a0b
-SHA256: 197044b28f232fd1ddf5e3b4968ea205133913032e96c54103009f63a43ed516
-Section: Tweaks
-Description: WCPulse
-Author: huami
-Name: WCPulse
-
-Package: com.iosdump.appdata
-Version: 2.7.5
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: debs/com.iosdump.appdata_2.7.5_iphoneos-arm64e.deb
-Size: 3950972
-MD5sum: 40ddc81b1b68b6986a140249a548e1a3
-SHA1: 09309a4237d83460527eb8a34bcf08a48044fe9c
-SHA256: 422c963b9ed8535459b0b3c49b44a9e0708e6e3eb0007e76c361ef79364c6b0a
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.freegrid
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 204
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.iosdump.freegrid_0.0.1_iphoneos-arm64e.deb
-Size: 13756
-MD5sum: 0dcfc05b194e7dd11076b2be1e5b60d0
-SHA1: 8024317c2d6d96798e4dd6c4a0885d1cb9047024
-SHA256: 371982b8adc93bf9432e3f61e651eb377b7c5a7582b6e42a628da54d9d94df99
-Section: Tweaks
-Description: 桌面图标随意摆放，仅支持 iOS 17
-Author: iosdump
-Name: FreeGrid
-
-Package: com.iosdump.shellx
-Version: 11.0
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 20244
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: debs/com.iosdump.shellx_11.0_iphoneos-arm64e.deb
-Size: 4456960
-MD5sum: 41ef36de218802c1aa9307377682e06d
-SHA1: f7123e56ea741452301cbec1ee6ef4e7fc60b634
-SHA256: 6468abc3f589f3450ffb501feecc0658fafcbcd7579be5921be97c11caeb04b4
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 11.3
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 11452
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
-Filename: debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
-Size: 2601634
-MD5sum: 875d7936255d0996660a65e605aa1d06
-SHA1: 995a1741bdeba8f0177736626107c88e10e64085
-SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.lclrc.squidgesturepro
-Version: 2.7.6
-Architecture: iphoneos-arm64e
-Maintainer: SquidForce
-Installed-Size: 6636
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Conflicts: com.lclrc.squidgesture
-Filename: debs/com.lclrc.squidgesturepro_2.7.6_iphoneos-arm64e.deb
-Size: 5332220
-MD5sum: 73253c5b7bbd7b8a15b550718b50826b
-SHA1: b008203fe0d122b49a17ce524326c4100c514841
-SHA256: 7ea0b037500934c1b6c2693cc3b2bae10ec1f588413693d6c4dbd5f2a91c94ea
-Section: Tweaks
-Description: Gestures
-Author: SquidForce
-Name: SquidGesture Pro
-
-Package: com.netskao.qqnotiavatar
-Version: 1.2-3
-Architecture: iphoneos-arm64e
-Maintainer: Nets
-Installed-Size: 236
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.netskao.qqnotiavatar_1.2-3_iphoneos-arm64e.deb
-Size: 45516
-MD5sum: 24fad43a3519107fcd534ac2bdc8339f
-SHA1: aff05ec91c1be449e0ecbaf974ba23a36fdcad98
-SHA256: 07f9338e6ac9a9e11566bb04d5805ffb84459c30ef4e10bbf5ac482475c2dc86
-Section: Netskao-Tweaks
-Description: Display Notification Avatars for QQ App using iOS15+ APIs
-Author: Netskao
-Name: QQNotiAvatar
-Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.qqnotiavatar
-
-Package: com.netskao.storeswitchaccounts
-Version: 1.1-4
-Architecture: iphoneos-arm64e
-Maintainer: Nets
-Installed-Size: 460
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64e.deb
-Size: 137600
-MD5sum: dc292f323d9007621e0c8f54c9f2d57e
-SHA1: 29098e9949bbeca82555e0c02756c72e2ac05e4a
-SHA256: 86ebcf103a34acaddb2aa80c1c0888e13f43aa3b008e1abeedf2e10387b02c08
-Section: Netskao-Tweaks
-Description: Conveniently switch between logged-in accounts, long press the desktop AppStore icon to switch
-Author: Netskao
-Name: StoreSwitchAccounts
-Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.storeswitchaccounts
-
-Package: com.netskao.wcdisablehotupdates
-Version: 1.1-3
-Architecture: iphoneos-arm64e
-Maintainer: Nets
-Installed-Size: 72
-Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: debs/com.netskao.wcdisablehotupdates_1.1-3_iphoneos-arm64e.deb
-Size: 2176
-MD5sum: ad2b5444a900dfa49d32b0d96bf2944e
-SHA1: e00614d0d9304f9d6364283552e0bda96253327f
-SHA256: 1a7eef3b68bcd5003532df492d479f42cdcf41f2a45172536f6f9abd0f4e2cd5
-Section: Netskao-Tweaks
-Description: 微信禁用热更新, 减少热更新频繁导致的杀后台。搭配Hello memory status使用效果更佳。
-Author: Netskao
-Name: 微信禁用热更新
-
-Package: com.netskao.wechatextension
-Version: 1.1-2~50
-Architecture: iphoneos-arm64e
-Maintainer: Nets
-Installed-Size: 56952
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.netskao.wechatextension_1.1-2~50_iphoneos-arm64e.deb
-Size: 41543126
-MD5sum: 51ba8a9c2a9eb9a194c2e2563d5446b9
-SHA1: 85382d6cf6e74b4d5d7160bbca7444b5f93cbbe0
-SHA256: 4718673da6f5cbd5d541275641161b4c8769eb6bc5a02e6bc4687997ce2742b9
-Section: Netskao-Tweaks
-Description: 微信扩展, 仅支持8.0.56及以上版本, 设置位于微信-设置
-Author: Netskao
-Name: 微信扩展
-
-Package: com.opa334.trollstorelite
-Version: 2.1.1-1
-Architecture: iphoneos-arm64e
-Maintainer: opa334
-Installed-Size: 3844
-Filename: debs/com.opa334.trollstorelite_2.1.1-1_iphoneos-arm64e.deb
-Size: 1739500
-MD5sum: d47682640599305df16c5a29e17bcd08
-SHA1: f01bfd3128120b9bf254b520e5458b639f13d263
-SHA256: a606e0576be5d508ff92a4d842b49698088889b85fb3ceeee43f4269ee03e376
-Section: Applications
-Description: TrollStore for RootHide jailbroken iOS
-Author: opa334
-Name: TrollStore Lite (RootHide)
-
-Package: com.squidforce.squidextender
-Version: 3.7.4
-Architecture: iphoneos-arm64e
-Maintainer: SquidForce
-Installed-Size: 10136
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/com.squidforce.squidextender_3.7.4_iphoneos-arm64e.deb
-Size: 6935890
-MD5sum: 1dac60b256af3bd8654295db9f0a3b2b
-SHA1: 5a10523446d5a5f43b765b0dea8305ff83c7a7b0
-SHA256: ff41cd5405fa1000074558c194b8ca3898a3134ed71c02834a034e45943690ac
-Section: Tweaks
-Description: Extend your keyboard to be more POWERFULL!
-Author: SquidForce
-Name: SquidExtender
-
-Package: com.tencent.themebox
-Version: 3.0.3
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/主题盒子3.0.3_roothide（隐根）.deb
-Size: 9172256
-MD5sum: c091b420e5012eb188846ad761808efa
-SHA1: fc45173e335902a69828b777a8b124c2ca880875
-SHA256: a317aa75017c0f02b9c4bd27be2cb8eff765f3955692854c6a9c0ec1a437ff9f
-Section: Tweaks
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子
-
-Package: com.tencent.themebox
-Version: 3.0.9
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/主题盒子3.0.9_roothide（隐根）.deb
-Size: 10044776
-MD5sum: 599e2ee49b958eecbd6e9ec1bc1f0294
-SHA1: 77b40985dbfd3e7800dc38d32a8b490732cfcc70
-SHA256: fa9efe955cf083148da43d0fc373cf30e052358f5dae9ae90d564c7300eeca48
-Section: Tweaks
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子
-
-Package: com.w3ltyyy.lead
-Version: 2.0.4
-Architecture: iphoneos-arm64e
-Maintainer: w3ltyyy
-Installed-Size: 6864
-Filename: debs/Lead_2.0.4_roothide.deb
-Size: 1436652
-MD5sum: 596467c85ae4a8ee4e363f8bfa1052f6
-SHA1: 5a07d1275da086e10b6dfbffabd567a4e577a846
-SHA256: db217c15a2496edbafacbd21e085fea230a166a4ebd589e3d372302f171133aa
-Section: Tweaks
-Description: The best Tweak For Telegram iOS
-Author: w3ltyyy
-Name: Lead
-
-Package: com.wkk.copylogx
-Version: 1.0-8
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 1612
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Filename: debs/com.wkk.copylogx_1.0-8_iphoneos-arm64e.deb
-Size: 222582
-MD5sum: 5f9c6f6c84fb89a7b6ab06f50a54eb78
-SHA1: 8aaa8065b20769aad9a804f78c2892e1e6314286
-SHA256: 6cf43c6db6ace7b818fffd167026f9c5801778048c011aab0997661835a1e11b
-Section: Tweaks
-Description: A lightweight clipboard panel for iOS.
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: CopylogX
-
-Package: com.wkk.keyboardx
-Version: 1.1-0
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 568
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.wkk.keyboardx_1.1-0_iphoneos-arm64e.deb
-Size: 77762
-MD5sum: e3e617fabb249fbbd86ac03501d523e8
-SHA1: 1d6be329f7aa31dcc5b0ff8d0ffda9c037e9f087
-SHA256: cbd0ad027c11be81fd944877b7f6a1bb535fe9605182bb6475667f88dbabcecc
-Section: Tweaks
-Description: 键盘调整。
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: KeyboardX
-
-Package: com.wkk.onestepx
-Version: 1.0-1
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 392
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 17.0)
-Filename: debs/com.wkk.onestepx_1.0-1_iphoneos-arm64e.deb
-Size: 101024
-MD5sum: 00b0ecd653518e76098bb9996810efbc
-SHA1: 1c9f10e094a2411bcd75bef85ff6206f0aed8a7d
-SHA256: 506203bcf2b034add260c8c682ed2f238e6efdefa5e9eec59700149896aa6e33
-Section: Tweaks
-Description: 为 iPhone 操作按钮提供独立的短按与长按动作。
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: OneStepX
-
-Package: com.wkk.wechatx
-Version: 2.2-1
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 15852
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wkk.wechatx_2.2-1_iphoneos-arm64e.deb
-Size: 4054302
-MD5sum: 1c7297fc3848f009d18a2220deb991a2
-SHA1: 3e8a73cb2b650efa0c5777387a838f59148fbaa9
-SHA256: ccdb4b64693cd2a8ca1a2f5738ea751ab075deefebf70a41dcfcc282ac4d603c
-Section: 微信插件
-Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
-Name: WeChatX
-
-Package: com.xuuz.douyinhelper
-Version: 2.2-5
-Architecture: iphoneos-arm64
-Maintainer: XUUᶻ
-Installed-Size: 17608
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.xuuz.douyinhelper_2.2-5_iphoneos-arm64.deb
-Size: 6803476
-MD5sum: fe5ad861e38dcd651708c4111fb0370e
-SHA1: c9492ee406f838d1edf55aecc0a57fd624f1672d
-SHA256: 81a20162d307c60876e451bc290ddd8ad3e675e14a06d8dbfc0c168c58523071
-Section: Tweaks
-Priority: optional
-Homepage: https://tc.uddz.cc/xuuz
-Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
-Author: XUUᶻ
-Name: 抖音助手
-
-Package: com.xuuz.douyinhelper
-Version: 2.2-6
-Architecture: iphoneos-arm64e
-Maintainer: XUUᶻ
-Installed-Size: 17640
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.xuuz.douyinhelper_2.2-6_iphoneos-arm64e.deb
-Size: 18607002
-MD5sum: 37d89f45d4463ca1d884540ac2bcfae3
-SHA1: 2940046ad44d6bb1b311d1b2623768d222e21cee
-SHA256: ed505434bd5786124de06d39468c632035815a5c29342ce7a0b5f9b94798e7bf
-Section: Tweaks
-Priority: optional
-Homepage: https://tc.uddz.cc/xuuz
-Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
-Author: XUUᶻ
-Name: 抖音助手
-
-Package: com.ylr.wcsurfacetrim
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: ylr
-Installed-Size: 272
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0)
-Filename: debs/AD com.ylr.wcsurfacetrim_1.0_iphoneos-arm64e.deb
-Size: 87578
-MD5sum: f8f0cf746852c8406fe38370698f46cd
-SHA1: 603e809e88ee9669f71493f2ca6027cc4d670895
-SHA256: bbeb64d9403c7395c93233d3b3cae4123fea2b71a18d2f982b1263126997b37f
-Section: Tweaks
-Description: 禁传播
-Author: ylr
-Name: 微信广而告之精简
-
-Package: con.twigalaxy
-Version: 1.1.4
-Architecture: iphoneos-arm64e
-Essential: no
-Maintainer: DeNsot
-Pre-Depends: rootless-compat(>= 0.9)
-Conflicts: con.twigalaxy
-Replaces: con.twigalaxy
-Provides: con.twigalaxy
-Filename: debs/con.twigalaxy_1.1.4_iphoneos-arm64e.deb
-Size: 435868
-MD5sum: 9f87dd9bd8f7d05862a995939393f8e3
-SHA1: 9f375c1a3fbbe6081bf7350913fef8c76c4067fd
-SHA256: d7a62e8322c84334b07365b9bf8505fca4ae271167b8c99c01b9ba64baa4af75
-Section: Tweaks
-Priority: optional
-Description: 1
-Author: DeNsot
-Name: TWIGalaxy
-
-Package: jp.dcsyhi.culprit
-Version: 1.0.2
-Architecture: iphoneos-arm64e
-Maintainer: Dcsyhi
-Installed-Size: 500
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>=15.0)
-Filename: debs/jp.dcsyhi.culprit_1.0.2_iphoneos-arm64e.deb
-Size: 180010
-MD5sum: 3c29b9b005e94bdb564731bb82893b97
-SHA1: 5028e9d12bdf3f09be9a39310f308f60bc9e6002
-SHA256: f2e669c98e93233a7bea5bf2a7d0053a4b2bcb2983efa22ff47e8088068d0cc3
-Section: Utilities
-Description: Crash reports grouped by process. Colored presentation informed by slog (Ethan Arbuckle, https://github.com/EthanArbuckle/slog).
-Author: Dcsyhi
-Depiction: https://dcsyhi1998.github.io/depiction/Culprit.html
-Icon: https://dcsyhi1998.github.io/icons/Culprit/Culprit.png
-Name: Culprit
-Sileodepiction: https://dcsyhi1998.github.io/Sileodepiction/Culprit.json
-
-Package: qqantirecall.x
-Version: 1.6.2
-Architecture: iphoneos-arm64e
-Maintainer: 𝙓
-Installed-Size: 1148
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/qqantirecall.x_1.6.2_iphoneos-arm64e (1).deb
-Size: 515824
-MD5sum: 800d51d347ed7dc5014560b79a148376
-SHA1: e683a0dc9cc89e158f39982ce02dbf8e1c48015c
-SHA256: c533f840ec61f3d11be3b705c8771987da565c4c4813199e11b8e17201000866
-Section: Tweaks
-Description: 模块入口位于QQ内设置: NTQQ_AntiRecall
-Author: 𝙓
-Name: NTQQ_AntiRecall
+Author: HuangBai <QQ:1343309363@qq.com>
 
