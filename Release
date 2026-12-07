@@ -2,9 +2,10 @@ Origin: ilan621
 Label: ilan621
 Suite: stable
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 arm64
 Components: main
 Description: My Cydia Repo
 SHA256:
-  d8fea69b2e134c5e450d1fd330dd0c48a31a97d1d15611a378ebca4984ed73f1 27815 Packages
-  e5c3f74dba489db027c648f71a936077a69e0ddb0bb4fcbf78e6560d231c961c 10569 Packages.gz
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 Packages
+  cb0c25e3697f5ff0200c1105b04de535ba54ead7391e210a053c6db22dc1e92a 29 Packages.gz
+  d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058 14 Packages.bz2
