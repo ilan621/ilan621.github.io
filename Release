@@ -6,5 +6,5 @@ Architectures: iphoneos-arm64
 Components: main
 Description: My Cydia Repo
 SHA256:
-  8312eaee4a43386a0aa4344d8dc511c57bc896d4251d8d24d32a2943d626cf02 26757 Packages
-  3c09a829f67730408fa76d276a90d4c0e869b26ad65ef0bf14f8cd8bf8a0b7c9 10394 Packages.gz
+  d8fea69b2e134c5e450d1fd330dd0c48a31a97d1d15611a378ebca4984ed73f1 27815 Packages
+  e5c3f74dba489db027c648f71a936077a69e0ddb0bb4fcbf78e6560d231c961c 10569 Packages.gz
