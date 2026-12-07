@@ -510,6 +510,21 @@ Description: 微信主题盒子
 Author: Mao
 Name: 主题盒子
 
+Package: com.tencent.themebox
+Version: 3.0.9
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/主题盒子3.0.9_roothide（隐根）.deb
+Size: 10044776
+MD5sum: 599e2ee49b958eecbd6e9ec1bc1f0294
+SHA1: 77b40985dbfd3e7800dc38d32a8b490732cfcc70
+SHA256: fa9efe955cf083148da43d0fc373cf30e052358f5dae9ae90d564c7300eeca48
+Section: Tweaks
+Description: 微信主题盒子
+Author: Mao
+Name: 主题盒子
+
 Package: com.w3ltyyy.lead
 Version: 2.0.4
 Architecture: iphoneos-arm64e
