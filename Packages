@@ -234,6 +234,66 @@ Icon: https://iili.io/CPAuDkN.png
 Name: GTok
 
 Package: com.huami.WCPulse
+Version: 1.6-7
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-7-arm64e.deb
+Size: 6107278
+MD5sum: 6001394122110e333f2f5b5d3cbb8080
+SHA1: 5c8c463ddcc7fae49facaee43a9b89cedab26a0c
+SHA256: 5073ef47b1e5266c24890f57b97bf3e86d311617977c08cdbbbd406a014e4fe1
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
+Package: com.huami.WCPulse
+Version: 1.6-8
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-8-arm64e.deb
+Size: 6135682
+MD5sum: 2562c2da11d35c15c966e8e6d17e78a4
+SHA1: eebbd918f5ac47eac40dc651eccd75e599511ef6
+SHA256: c1caa738b356bf061c8b6fe42e0fbec61dacb0d7048e3b9d59d3e1e3c911b28c
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
+Package: com.huami.WCPulse
+Version: 1.6-9
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.6-9-arm64e.deb
+Size: 4850944
+MD5sum: fa2e2690ade341302b7f63cdacb724fc
+SHA1: 6fef9230b7365b39d1e2f68add02e9095f9c9636
+SHA256: 178c3cc0916e0b6d3a718f1a7a8de8c170a1828b7ae2defc5f41ea53ed437cce
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
+Package: com.huami.WCPulse
+Version: 1.7-1
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPulse_1.7-1-arm64e.deb
+Size: 4892374
+MD5sum: c8b7453bb6e8798b94d871cf04e920f5
+SHA1: b3fcf4a2b5dce5e086b5a3ac9e24e6615d0339cc
+SHA256: c10f40785dd96dd8fa12494d579ea6ca7278d55277bdcfeaa09ced389db6a0fd
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
+Package: com.huami.WCPulse
 Version: 1.7-2
 Architecture: iphoneos-arm64e
 Maintainer: huami
@@ -281,6 +341,23 @@ Section: Tweaks
 Description: 桌面图标随意摆放，仅支持 iOS 17
 Author: iosdump
 Name: FreeGrid
+
+Package: com.iosdump.shellx
+Version: 11.0
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 20244
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: debs/com.iosdump.shellx_11.0_iphoneos-arm64e.deb
+Size: 4456960
+MD5sum: 41ef36de218802c1aa9307377682e06d
+SHA1: f7123e56ea741452301cbec1ee6ef4e7fc60b634
+SHA256: 6468abc3f589f3450ffb501feecc0658fafcbcd7579be5921be97c11caeb04b4
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 11.3
@@ -515,6 +592,24 @@ Description: 一个新生代的插件，主打自由定义与实用为主，更�
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 Name: WeChatX
+
+Package: com.xuuz.douyinhelper
+Version: 2.2-5
+Architecture: iphoneos-arm64
+Maintainer: XUUᶻ
+Installed-Size: 17608
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.xuuz.douyinhelper_2.2-5_iphoneos-arm64.deb
+Size: 6803476
+MD5sum: fe5ad861e38dcd651708c4111fb0370e
+SHA1: c9492ee406f838d1edf55aecc0a57fd624f1672d
+SHA256: 81a20162d307c60876e451bc290ddd8ad3e675e14a06d8dbfc0c168c58523071
+Section: Tweaks
+Priority: optional
+Homepage: https://tc.uddz.cc/xuuz
+Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
+Author: XUUᶻ
+Name: 抖音助手
 
 Package: com.xuuz.douyinhelper
 Version: 2.2-6
